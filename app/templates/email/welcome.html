@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; }
+        .footer { text-align: center; padding: 10px; font-size: 12px; color: #777; }
+        .btn { display: inline-block; padding: 10px 20px; background: #667eea; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome to My Flask App!</h1>
+        </div>
+        <div class="content">
+            <h2>Hello {{ username }}!</h2>
+            <p>Thank you for registering at My Flask App. We're excited to have you on board!</p>
+            <p>With our platform, you can:</p>
+            <ul>
+                <li>Create and share blog posts</li>
+                <li>Chat with other users in real-time</li>
+                <li>Comment on posts</li>
+                <li>Build your profile</li>
+            </ul>
+            <p>
+                <a href="http://localhost:5000" class="btn">Visit Our Website</a>
+            </p>
+            <p>Best regards,<br>The Flask App Team</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2025 My Flask App. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>Welcome to My Flask App!
+
+Hello {{ username }}!
+
+Thank you for registering at My Flask App. We're excited to have you on board!
+
+With our platform, you can:
+- Create and share blog posts
+- Chat with other users in real-time
+- Comment on posts
+- Build your profile
+
+Visit our website: http://localhost:5000
+
+Best regards,
+The Flask App Team

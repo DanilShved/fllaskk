@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h4>Profile Info</h4>
+            </div>
+            <div class="card-body">
+                <h5>{{ user.username }}</h5>
+                <p>Email: {{ user.email }}</p>
+                <p>Member since: {{ user.registered_on.strftime('%Y-%m-%d') }}</p>
+                <p>Total posts: {{ user.posts.count() }}</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4>Posts by {{ user.username }}</h4>
+            </div>
+            <div class="card-body">
+                {% if posts %}
+                    {% for post in posts %}
+                        <div>
+                            <h5>{{ post.title }}</h5>
+                            <p>{{ post.body[:150] }}...</p>
+                            <small>{{ post.created_at.strftime('%Y-%m-%d %H:%M') }}</small>
+                            <hr>
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <p>No posts yet.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

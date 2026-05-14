@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <img src="https://via.placeholder.com/800x300/764ba2/ffffff?text=About+Flask+App"
+             class="img-fluid rounded mb-4" alt="About Us">
+
+        <h1 class="text-center mb-4">About Us</h1>
+        <div class="card">
+            <div class="card-body">
+                <h4>Welcome to My Flask App</h4>
+                <p>This is a comprehensive Flask web application built as part of the learning journey. The application demonstrates:</p>
+
+                <h5>✨ Features:</h5>
+                <ul>
+                    <li>User authentication (registration, login, logout)</li>
+                    <li>Blog posts with CRUD operations</li>
+                    <li>Comments system</li>
+                    <li>User profiles</li>
+                    <li>Real-time chat using WebSocket</li>
+                    <li>RESTful API</li>
+                    <li>Database management with SQLAlchemy</li>
+                    <li>Form handling and validation</li>
+                    <li>Responsive design with Bootstrap</li>
+                </ul>
+
+                <h5>🛠️ Technologies Used:</h5>
+                <ul>
+                    <li>Flask 3.0.3 - Web framework</li>
+                    <li>SQLAlchemy - ORM for database</li>
+                    <li>Flask-Login - User session management</li>
+                    <li>Flask-WTF - Form handling</li>
+                    <li>Flask-SocketIO - Real-time communication</li>
+                    <li>SQLite - Database</li>
+                    <li>Bootstrap 5 - Frontend styling</li>
+                </ul>
+
+                <hr>
+                <p class="text-muted text-center">Version 1.0 | Created for educational purposes</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
